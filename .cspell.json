@@ -7,6 +7,7 @@
     "commitlint",
     "FormatJS",
     "FormattedMessage",
+    "Hessell",
     "intl",
     "katex",
     "messageformat",
