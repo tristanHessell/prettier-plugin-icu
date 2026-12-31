@@ -1,5 +1,7 @@
 # prettier-plugin-icu
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Make your ICU messages readable. A [Prettier](https://prettier.io) 3 plugin
 that formats the [ICU message syntax](https://formatjs.github.io/docs/core-concepts/icu-syntax)
 inside your React Intl / FormatJS messages, so that plurals and selects are
@@ -131,36 +133,9 @@ messages become template literals.
 
 ## Contributing
 
-```sh
-npm install
-npm test      # run the test suite
-npm run lint  # Prettier, spelling and Markdown checks
-npm run build
-```
-
-Run `git commit` without a message to write a Conventional Commit
-interactively. To provide a message directly, use
-`git commit -m "type: description"`.
-
-### Releasing
-
-Run `npm version <version> --no-git-tag-version` to update `package.json` and
-`package-lock.json`, then merge that change. Publish a GitHub Release from that
-commit with a matching `v<version>` tag (for example, `v1.2.3`). The Publish
-workflow checks the package and publishes that version to npm.
-
-Before the first release, configure npm trusted publishing for this repository:
-
-1. Make sure the `prettier-plugin-icu` package name is available and set up your
-   npm account.
-2. In the package's npm settings, add a GitHub Actions trusted publisher for
-   this repository and the `publish.yml` workflow. Allow direct publishing with
-   `npm publish`.
-3. Publish a GitHub Release with a tag matching the version in `package.json`.
-
-The workflow uses npm's OIDC trusted publishing and provenance; no npm token
-needs to be stored in GitHub.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to set up the project, run the
+checks and publish a release.
 
 ## License
 
-MIT
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Tristan Hessell.
